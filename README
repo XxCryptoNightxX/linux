@@ -16,3 +16,9 @@ several of them using the Restructured Text markup notation.
 Please read the Documentation/process/changes.rst file, as it contains the
 requirements for building and running the kernel, and information about
 the problems which may result by upgrading your kernel.
+
+Personal fork reference
+=======================
+
+This personal fork records Linux 5.2.0-rc4. See FORK-NOTES.md for the
+snapshot identity and the scope of future learning branches.
